@@ -42,7 +42,7 @@
 ---------------------------------------------------------------- settings
 local DOMAINS_FILE    = "/etc/suricata/ddns-domains.txt"
 local EXCEPTIONS_FILE = "/etc/suricata/ddns-exceptions.txt"
-local WINDOW          = 600    -- seconds: history per client, and pause before the same
+local WINDOW          = 500    -- seconds: history per client, and pause before the same
                                -- client + host alerts again (query, answer, sni modes)
 local HOSTS_SHOWN     = 5      -- hosts listed in ddns_hosts_seen
 local MAX_CLIENTS     = 5000   -- memory guard: clients kept per thread
